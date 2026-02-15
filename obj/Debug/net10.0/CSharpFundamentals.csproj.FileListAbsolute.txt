@@ -1,0 +1,14 @@
+/Users/tuinui/.gemini/antigravity/playground/twilight-exoplanet/obj/Debug/net10.0/CSharpFundamentals.GeneratedMSBuildEditorConfig.editorconfig
+/Users/tuinui/.gemini/antigravity/playground/twilight-exoplanet/obj/Debug/net10.0/CSharpFundamentals.AssemblyInfoInputs.cache
+/Users/tuinui/.gemini/antigravity/playground/twilight-exoplanet/obj/Debug/net10.0/CSharpFundamentals.AssemblyInfo.cs
+/Users/tuinui/.gemini/antigravity/playground/twilight-exoplanet/obj/Debug/net10.0/CSharpFundamentals.csproj.CoreCompileInputs.cache
+/Users/tuinui/.gemini/antigravity/playground/twilight-exoplanet/bin/Debug/net10.0/CSharpFundamentals
+/Users/tuinui/.gemini/antigravity/playground/twilight-exoplanet/bin/Debug/net10.0/CSharpFundamentals.deps.json
+/Users/tuinui/.gemini/antigravity/playground/twilight-exoplanet/bin/Debug/net10.0/CSharpFundamentals.runtimeconfig.json
+/Users/tuinui/.gemini/antigravity/playground/twilight-exoplanet/bin/Debug/net10.0/CSharpFundamentals.dll
+/Users/tuinui/.gemini/antigravity/playground/twilight-exoplanet/bin/Debug/net10.0/CSharpFundamentals.pdb
+/Users/tuinui/.gemini/antigravity/playground/twilight-exoplanet/obj/Debug/net10.0/CSharpFundamentals.dll
+/Users/tuinui/.gemini/antigravity/playground/twilight-exoplanet/obj/Debug/net10.0/refint/CSharpFundamentals.dll
+/Users/tuinui/.gemini/antigravity/playground/twilight-exoplanet/obj/Debug/net10.0/CSharpFundamentals.pdb
+/Users/tuinui/.gemini/antigravity/playground/twilight-exoplanet/obj/Debug/net10.0/CSharpFundamentals.genruntimeconfig.cache
+/Users/tuinui/.gemini/antigravity/playground/twilight-exoplanet/obj/Debug/net10.0/ref/CSharpFundamentals.dll
